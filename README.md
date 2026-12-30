@@ -6,8 +6,8 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/Bernad-Meckenzi-S">
-  <img src="https://img.shields.io/badge/-LinkedIn-bernad-meckenzi-s-377646329?style=for-the-badge&logo=Linkedin&logoColor=white"/>
+<a href="[https://linkedin.com/in/Bernad-Meckenzi-S](https://www.linkedin.com/in/bernad-meckenzi-s-377646329/)">
+  <img src="https://img.shields.io/badge/-LinkedIn-377646329?style=for-the-badge&logo=Linkedin&logoColor=white"/>
 </a>
 <a href="mailto:Bernadj409@gmail.com">
   <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=Gmail&logoColor=white"/>
